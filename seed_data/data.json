@@ -1,0 +1,205 @@
+{
+    "doctors": [
+        {
+            "id": "doc_seed01",
+            "first_name": "Sarah",
+            "last_name": "Chen",
+            "email": "dr.chen@telehealthconnect.com",
+            "phone": "+1-555-0201",
+            "specialization": "Internal Medicine",
+            "license_number": "MD-78901",
+            "years_of_experience": 12,
+            "bio": "Board-certified internist specializing in preventive medicine and chronic disease management. Trained at Johns Hopkins with fellowship in telemedicine.",
+            "consultation_fee": 150.0,
+            "rating": 4.9
+        },
+        {
+            "id": "doc_seed02",
+            "first_name": "Michael",
+            "last_name": "Okonkwo",
+            "email": "dr.okonkwo@telehealthconnect.com",
+            "phone": "+1-555-0202",
+            "specialization": "Cardiology",
+            "license_number": "MD-45678",
+            "years_of_experience": 18,
+            "bio": "Cardiologist with extensive experience in remote cardiac monitoring and telehealth cardiac consultations.",
+            "consultation_fee": 250.0,
+            "rating": 4.8
+        },
+        {
+            "id": "doc_seed03",
+            "first_name": "Emily",
+            "last_name": "Nakamura",
+            "email": "dr.nakamura@telehealthconnect.com",
+            "phone": "+1-555-0203",
+            "specialization": "Dermatology",
+            "license_number": "MD-23456",
+            "years_of_experience": 8,
+            "bio": "Dermatologist specializing in teledermatology, skin cancer screening via digital imaging, and chronic skin condition management.",
+            "consultation_fee": 175.0,
+            "rating": 4.7
+        },
+        {
+            "id": "doc_seed04",
+            "first_name": "James",
+            "last_name": "Williams",
+            "email": "dr.williams@telehealthconnect.com",
+            "phone": "+1-555-0204",
+            "specialization": "Pediatrics",
+            "license_number": "MD-34567",
+            "years_of_experience": 14,
+            "bio": "Pediatrician focused on remote child healthcare, developmental assessments, and family wellness programs.",
+            "consultation_fee": 130.0,
+            "rating": 4.9
+        },
+        {
+            "id": "doc_seed05",
+            "first_name": "Priya",
+            "last_name": "Sharma",
+            "email": "dr.sharma@telehealthconnect.com",
+            "phone": "+1-555-0205",
+            "specialization": "Psychiatry",
+            "license_number": "MD-56789",
+            "years_of_experience": 10,
+            "bio": "Psychiatrist specializing in telepsychiatry, anxiety disorders, depression management, and cognitive behavioral therapy via video.",
+            "consultation_fee": 200.0,
+            "rating": 4.6
+        }
+    ],
+    "patients": [
+        {
+            "id": "pat_seed01",
+            "first_name": "Alex",
+            "last_name": "Rivera",
+            "email": "alex.rivera@email.com",
+            "phone": "+1-555-1001",
+            "date_of_birth": "1988-03-22",
+            "gender": "Male",
+            "blood_type": "O+",
+            "allergies": "None known",
+            "medical_history": "Hypertension (controlled)"
+        },
+        {
+            "id": "pat_seed02",
+            "first_name": "Maria",
+            "last_name": "Santos",
+            "email": "maria.santos@email.com",
+            "phone": "+1-555-1002",
+            "date_of_birth": "1992-07-14",
+            "gender": "Female",
+            "blood_type": "A+",
+            "allergies": "Penicillin, Sulfa drugs",
+            "medical_history": "Asthma"
+        },
+        {
+            "id": "pat_seed03",
+            "first_name": "David",
+            "last_name": "Kim",
+            "email": "david.kim@email.com",
+            "phone": "+1-555-1003",
+            "date_of_birth": "1975-11-30",
+            "gender": "Male",
+            "blood_type": "B+",
+            "allergies": "Latex",
+            "medical_history": "Type 2 Diabetes, High cholesterol"
+        },
+        {
+            "id": "pat_seed04",
+            "first_name": "Fatima",
+            "last_name": "Al-Rashid",
+            "email": "fatima.alrashid@email.com",
+            "phone": "+1-555-1004",
+            "date_of_birth": "1995-01-08",
+            "gender": "Female",
+            "blood_type": "AB-",
+            "allergies": "None known",
+            "medical_history": "Migraine (chronic)"
+        },
+        {
+            "id": "pat_seed05",
+            "first_name": "John",
+            "last_name": "O'Brien",
+            "email": "john.obrien@email.com",
+            "phone": "+1-555-1005",
+            "date_of_birth": "1983-09-17",
+            "gender": "Male",
+            "blood_type": "O-",
+            "allergies": "Codeine",
+            "medical_history": "GERD, Anxiety"
+        },
+        {
+            "id": "pat_seed06",
+            "first_name": "Lisa",
+            "last_name": "Chang",
+            "email": "lisa.chang@email.com",
+            "phone": "+1-555-1006",
+            "date_of_birth": "2001-04-25",
+            "gender": "Female",
+            "blood_type": "A-",
+            "allergies": "None known",
+            "medical_history": "Seasonal allergies"
+        }
+    ],
+    "appointments": [
+        {
+            "id": "appt_seed01",
+            "patient_id": "pat_seed01",
+            "doctor_id": "doc_seed01",
+            "scheduled_date": "2025-06-20",
+            "scheduled_time": "09:00",
+            "duration_minutes": 30,
+            "appointment_type": "general",
+            "reason": "Blood pressure follow-up and medication review",
+            "status": "scheduled",
+            "is_video": true
+        },
+        {
+            "id": "appt_seed02",
+            "patient_id": "pat_seed02",
+            "doctor_id": "doc_seed03",
+            "scheduled_date": "2025-06-20",
+            "scheduled_time": "10:30",
+            "duration_minutes": 30,
+            "appointment_type": "specialist",
+            "reason": "Skin rash evaluation, recurring eczema",
+            "status": "scheduled",
+            "is_video": true
+        },
+        {
+            "id": "appt_seed03",
+            "patient_id": "pat_seed03",
+            "doctor_id": "doc_seed02",
+            "scheduled_date": "2025-06-21",
+            "scheduled_time": "14:00",
+            "duration_minutes": 45,
+            "appointment_type": "specialist",
+            "reason": "Cardiac assessment, chest discomfort during exercise",
+            "status": "scheduled",
+            "is_video": true
+        },
+        {
+            "id": "appt_seed04",
+            "patient_id": "pat_seed04",
+            "doctor_id": "doc_seed05",
+            "scheduled_date": "2025-06-22",
+            "scheduled_time": "11:00",
+            "duration_minutes": 60,
+            "appointment_type": "follow_up",
+            "reason": "Chronic migraine management follow-up",
+            "status": "scheduled",
+            "is_video": true
+        },
+        {
+            "id": "appt_seed05",
+            "patient_id": "pat_seed05",
+            "doctor_id": "doc_seed01",
+            "scheduled_date": "2025-06-18",
+            "scheduled_time": "15:30",
+            "duration_minutes": 30,
+            "appointment_type": "general",
+            "reason": "GERD symptoms worsening, medication adjustment",
+            "status": "completed",
+            "is_video": true
+        }
+    ]
+}
