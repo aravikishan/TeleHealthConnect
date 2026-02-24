@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  telehealthconnect:
+    build: .
+    container_name: telehealthconnect
+    ports:
+      - "8012:8012"
+    environment:
+      - TELEHEALTH_PORT=8012
+      - TELEHEALTH_DEBUG=false
+    volumes:
+      - telehealth_data:/app/instance
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8012/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  telehealth_data:
